@@ -1,0 +1,24 @@
+name: Transaction behavior
+description: Report an unexpected result with synthetic data
+title: "[Bug] "
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: TxKnit, Go, adapter and database versions
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproducer with synthetic data
+      description: Remove DSNs and personal information. Use private reporting for sensitive findings.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and observed outcomes
+      description: Include stage, attempts and independently observed database state.
+    validations:
+      required: true
